@@ -86,12 +86,13 @@ main hr {
 .thirdSection {
     max-width: 80vw;
     margin: auto;
+    padding-top: 50px;
 
 }
 .edTech{
     display : flex;
     justify-content: space-between;
-    margin-top: 20px;
+    margin-top: 25px;
 }
 .edTech h3{
     font-size: 1.3rem;
