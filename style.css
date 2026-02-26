@@ -79,13 +79,14 @@ main hr {
     color: blueviolet;
 }
 
-/* ABOUT ME */
+/*--------------- ABOUT ME ------------*/
 .secondSection {
     max-width: 80vw;
     margin: auto;
+    padding-top: 50px;
 }
 
-/* EDUCATION */
+/*----------------- EDUCATION ------------------*/
 .thirdSection {
     max-width: 80vw;
     margin: auto;
@@ -234,4 +235,80 @@ main hr {
     filter: invert(32%) sepia(78%) saturate(2200%) hue-rotate(240deg) brightness(95%) contrast(95%);
     padding: auto;
     margin-bottom: 100px;
+}
+/* ================= MOBILE FIX ================= */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  nav {
+    padding: 15px;
+  }
+
+  nav ul {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* HERO SECTION */
+  .firstSection {
+    flex-direction: column-reverse;
+    text-align: center;
+    height: auto;
+    gap: 30px;
+  }
+
+  .leftSection {
+    width: 100%;
+    font-size: 28px;
+  }
+
+  .rightSection {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .rightSection img {
+    width: 220px;
+  }
+
+  /* ABOUT */
+  .secondSection {
+    padding: 0 25px;
+  }
+
+  /* EXPERIENCE SECTION */
+  .edWork {
+    margin-left: 0;
+  }
+
+  .edFour,
+  .edThree,
+  .edTwo,
+  .edOne {
+    width: 100%;
+    left: 0;
+  }
+
+  .liner {
+    display: none;
+  }
+
+  /* SKILLS */
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 20px;
+  }
+
+  /* CONTACT */
+  .contact {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .social img {
+    width: 28px;
+  }
 }
