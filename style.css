@@ -197,7 +197,34 @@ main hr {
     font-size: 1.2rem;
     font-weight: 600;
 }
-
+/* ----------- PROJECTS ------------------------ */
+.seventhSection {
+    max-width: 80vw;
+    margin: auto;
+}
+.grid-container2{
+    display: grid;
+    /* responsive columns: each column min 200px, stretch to fill */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 50px;
+    margin-top: 34px;
+}
+.item1{
+    
+    /* text-align: center; */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 23px;
+}
+.item1 img{
+    height: 400px;
+    width: 400px;
+    border: 2px solid #9c97f1;
+    border-radius: 23px;
+}
+.item1:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 20px rgba(156, 151, 241, 0.5);
+}
 /* ---------------------- CONTACT ME ----------------------- */
 .sixthSection {
     max-width: 80vw;
