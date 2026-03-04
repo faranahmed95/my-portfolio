@@ -10,7 +10,10 @@ body {
     color: white;
     font-family: "Poppins", sans-serif;
 }
-
+/* Hide hamburger by default (Desktop) */
+.menu-toggle {
+    display: none;
+}
 nav {
     display: flex;
     justify-content: space-around;
@@ -300,15 +303,17 @@ RESPONSIVE FIX - CLEAN VERSION
     }
 }
 
-/* ===== MOBILE VIEW ===== */
+/* ======================== MOBILE VIEW ========================= */
 @media (max-width: 768px) {
 
     nav {
         padding: 20px;
     }
-
+    
     .menu-toggle {
         display: block;
+        font-size: 28px;
+        cursor: pointer;
     }
 
     .right {
