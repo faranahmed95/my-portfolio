@@ -13,6 +13,8 @@ body {
 /* Hide hamburger by default (Desktop) */
 .menu-toggle {
     display: none;
+    font-size: 28px;
+    cursor: pointer;
 }
 nav {
     display: flex;
@@ -309,7 +311,7 @@ RESPONSIVE FIX - CLEAN VERSION
     nav {
         padding: 20px;
     }
-    
+
     .menu-toggle {
         display: block;
         font-size: 28px;
