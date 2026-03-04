@@ -17,15 +17,17 @@
     <header>
         <nav>
             <div class="left">Faran's Portfolio</div>
-            <div class="right">
+            <div class="menu-toggle" id="menu-toggle">
+                ☰
+            </div>
+                <div class="right" id="nav-links">
                 <ul>
                     <li><a href="#100">Home</a></li>
                     <!-- <li><a href="#101">About</a></li> -->
                     <!-- <li><a href="#102">Education</a></li> -->
                     <li><a href="#103">Experience</a></li>
                     <li><a href="#104">Skills</a></li>
-                    <li><a href="#106">Projects</a>
-                    <li>
+                    <li><a href="#106">Projects</a></li>
                     <li><a href="#105">Contact Me</a></li>
                 </ul>
             </div>
@@ -242,6 +244,14 @@
             typeSpeed: 50,
         });
     </script>
+    <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
 </body>
 
 </html>

@@ -263,79 +263,98 @@ main hr {
     padding: auto;
     margin-bottom: 100px;
 }
-/* ================= MOBILE FIX ================= */
+/* ===============================
+RESPONSIVE FIX - CLEAN VERSION
+================================= */
+
+/* ===== TABLET VIEW ===== */
+@media (max-width: 992px) {
+
+    .firstSection {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .firstSection > div {
+        width: 100%;
+    }
+
+    .rightSection img {
+        max-width: 320px;
+    }
+
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-container2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        text-align: center;
+    }
+}
+
+/* ===== MOBILE VIEW ===== */
 @media (max-width: 768px) {
 
-  /* NAVBAR */
-  nav {
-    padding: 15px;
-  }
+    nav {
+        padding: 20px;
+    }
 
-  nav ul {
-    gap: 15px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
+    .menu-toggle {
+        display: block;
+    }
 
-  /* HERO SECTION */
-  .firstSection {
-    flex-direction: column-reverse;
-    text-align: center;
-    height: auto;
-    gap: 30px;
-  }
+    .right {
+        position: absolute;
+        top: 89px;
+        right: -100%;
+        background: rgb(25, 25, 54);
+        width: 100%;
+        transition: 0.3s ease;
+        padding: 20px 0;
+    }
 
-  .leftSection {
-    width: 100%;
-    font-size: 28px;
-  }
+    .right.active {
+        right: 0;
+    }
 
-  .rightSection {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-  }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
 
-  .rightSection img {
-    width: 220px;
-  }
+    .firstSection {
+        margin-top: 40px;
+    }
 
-  /* ABOUT */
-  .secondSection {
-    padding: 0 25px;
-  }
+    .leftSection {
+        font-size: 1.8rem;
+    }
 
-  /* EXPERIENCE SECTION */
-  .edWork {
-    margin-left: 0;
-  }
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
 
-  .edFour,
-  .edThree,
-  .edTwo,
-  .edOne {
-    width: 100%;
-    left: 0;
-  }
+    .grid-container2 {
+        grid-template-columns: 1fr;
+    }
 
-  .liner {
-    display: none;
-  }
+    .item1 img {
+        width: 100%;
+        height: auto;
+    }
 
-  /* SKILLS */
-  .grid-container {
-    grid-template-columns: repeat(2, 1fr);
-    padding: 0 20px;
-  }
-
-  /* CONTACT */
-  .contact {
-    flex-direction: column;
-    align-items: center;
-    gap: 25px;
-  }
-
-  .social img {
-    width: 28px;
-  }
+    .contact {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
 }
